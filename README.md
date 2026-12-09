@@ -2,17 +2,11 @@
 
 ![Java CI](https://github.com/YuliyaJMS/aqa-page-object/actions/workflows/build.yml/badge.svg)
 
-Автотесты перевода между картами в учебном приложении `app-ibank-build-for-testers.jar`.
+Автотесты перевода между картами (Selenide 6.19.1 + JUnit 5 + Gradle).
 
-## Стек
-- Java 11
-- Selenide 6.19.1
-- JUnit 5
-- Gradle
-- GitHub Actions (CI)
+## Запуск
+1. `java -jar artifacts/app-ibank-build-for-testers.jar`
+2. `./gradlew test`
 
-## Как запустить локально
-
-1. Запустить приложение:
-   ```bash
-   java -jar artifacts/app-ibank-build-for-testers.jar
+## Найденные дефекты
+См. [Issues](https://github.com/YuliyaJMS/aqa-page-object/issues).
