@@ -12,7 +12,6 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 class CardTransferTest {
     private DashboardPage dashboardPage;
 
-    // Индексы карт в списке: 0 = first (0001), 1 = second (0002)
     private static final int SOURCE_INDEX = 0;
     private static final int TARGET_INDEX = 1;
 
@@ -30,8 +29,6 @@ class CardTransferTest {
         int targetBefore = dashboardPage.getCardBalance(TARGET_INDEX);
 
         int amount = 1000;
-        // «Пополнить» на получателе (index 1) → поле «Куда» заполнится само.
-        // В «Откуда» вписываем полный номер источника.
         dashboardPage.selectCard(TARGET_INDEX)
                 .transfer(String.valueOf(amount),
                         DataHelper.getFirstCard().getNumber());

@@ -1,13 +1,11 @@
 package ru.netology.pages;
 
 import com.codeborne.selenide.ElementsCollection;
-import com.codeborne.selenide.SelenideElement;
 
 import static com.codeborne.selenide.Selenide.$$;
 
 public class DashboardPage {
 
-    // Эталонный селектор из подсказки: карточка = div внутри li.list__item
     private final ElementsCollection cards = $$(".list__item div");
 
     private final String balanceStart  = "баланс: ";
@@ -22,7 +20,6 @@ public class DashboardPage {
         return new TransferPage();
     }
 
-    // Вырезаем сумму строго между маркерами — не съедаем цифры номера карты
     private int extractBalance(String text) {
         var start = text.indexOf(balanceStart);
         var finish = text.indexOf(balanceFinish);
